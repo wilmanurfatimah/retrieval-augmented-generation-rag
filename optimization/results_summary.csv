@@ -1,0 +1,4 @@
+config,chunk_size,overlap,top_k,retrieval_success_rate_%,avg_latency_ms,notes
+config_a,300,50,3,100.0,4075.00,"Shorter chunks, faster retrieval"
+config_b,600,100,5,100.0,2640.33,"Medium chunks, balanced"
+config_c,1000,200,5,100.0,5256.48,"Larger chunks, better context"

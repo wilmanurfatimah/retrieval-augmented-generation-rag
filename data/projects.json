@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Project Alpha",
+    "status": "Active",
+    "team_size": 5,
+    "budget": 50000
+  },
+  {
+    "id": 2,
+    "name": "Project Beta",
+    "status": "Planning",
+    "team_size": 3,
+    "budget": 25000
+  },
+  {
+    "id": 3,
+    "name": "Project Gamma",
+    "status": "Completed",
+    "team_size": 8,
+    "budget": 75000
+  }
+]

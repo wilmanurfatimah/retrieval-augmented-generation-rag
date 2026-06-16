@@ -1,0 +1,34 @@
+[
+  {
+    "question": "What is a Large Language Model and what are its main capabilities?",
+    "expected_answer": "LLM can understand context, generate text, process at scale, and handle complex language"
+  },
+  {
+    "question": "What are the advantages of Large Language Models?",
+    "expected_answer": "understanding language, generative capability, scalability, contextual learning, handling language challenges"
+  },
+  {
+    "question": "What is the Transformer architecture and how does it work?",
+    "expected_answer": "Transformer uses self-attention mechanism to understand word relationships"
+  },
+  {
+    "question": "What are some popular examples of Large Language Models?",
+    "expected_answer": "GPT, BERT, ChatGPT, Llama, and other models mentioned in the documents"
+  },
+  {
+    "question": "How is an LLM trained and what stages are involved?",
+    "expected_answer": "pre-training on large text datasets and fine-tuning on specific tasks"
+  },
+  {
+    "question": "What are the applications of Large Language Models?",
+    "expected_answer": "text generation, sentiment analysis, chatbots, translation, and various NLP tasks"
+  },
+  {
+    "question": "What is the relationship between LLM and Machine Learning?",
+    "expected_answer": "LLM is advanced implementation of deep learning within machine learning"
+  },
+  {
+    "question": "What are the challenges and ethical considerations for LLMs?",
+    "expected_answer": "bias, privacy concerns, ethical regulations, and responsible AI development"
+  }
+]

@@ -1,0 +1,24 @@
+configs:
+  config_a:
+    chunk_size: 300
+    chunk_overlap: 50
+    top_k: 3
+    description: "Shorter chunks, faster retrieval"
+    
+  config_b:
+    chunk_size: 600
+    chunk_overlap: 100
+    top_k: 5
+    description: "Medium chunks, balanced"
+    
+  config_c:
+    chunk_size: 1000
+    chunk_overlap: 200
+    top_k: 5
+    description: "Larger chunks, better context"
+
+# Test settings
+test_settings:
+  num_test_queries: 8  # Uses eval_dataset.json
+  runs_per_config: 1   # Average across multiple runs
+  timeout_seconds: 60

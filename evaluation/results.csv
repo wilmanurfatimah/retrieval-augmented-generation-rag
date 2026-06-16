@@ -1,0 +1,64 @@
+question,expected_answer,generated_answer,retrieval_success,llm_score,latency_ms,timestamp
+What is a Large Language Model and what are its main capabilities?,"LLM can understand context, generate text, process at scale, and handle complex language","Large Language Model (LLM) adalah jenis model kecerdasan buatan (AI) yang dilatih pada kumpulan data teks yang sangat besar untuk memahami, menghasilkan, dan memproses bahasa alami (Natural Language). Fitur Utama LLM meliputi:
+
+* Kemampuan Pemahaman Bahasa: Memahami konteks dan makna di dalam teks manusia.
+* Kemampuan Generatif: Mampu menghasilkan teks yang relevan dan koheren.
+* Skalabilitas: Dapat diproses pada skala data yang sangat besar.
+* Pembelajaran Kontekstual: Menggunakan konteks historis untuk menghasilkan respon yang sesuai.",Yes,4,10113.831999944523,2025-12-17 10:28:29
+What are the advantages of Large Language Models?,"understanding language, generative capability, scalability, contextual learning, handling language challenges","Berikut beberapa kelebihan utama dari Large Language Models (LLM):
+
+1. **Kemampuan Pemahaman Bahasa**: LLM dapat memahami konteks dan makna di dalam teks manusia dengan lebih baik, serta memiliki kemampuan untuk mengerti humor, analogi, dan bahasa idiomatis.
+2. **Kemampuan Generatif**: LLM dapat menghasilkan teks yang relevan dan koheren, serta dapat melakukan penjelasan, menjelaskan, dan mengembangkan ide yang lebih lanjut.
+3. **Skalabilitas**: LLM dapat diproses pada skala data yang sangat besar, sehingga dapat digunakan untuk menganalisis dan memproses data besar.
+4. **Pembelajaran Kontekstual**: LLM dapat menggunakan konteks historis untuk menghasilkan respon yang sesuai, sehingga dapat memahami situasi dan kondisi yang lebih kompleks.
+5. **Transfer Learning**: LLM dapat melakukan transfer learning, yaitu kemampuan untuk memanfaatkan pengetahuan dan keterampilan yang telah dipelajari dari satu tugas untuk tugas lainnya.
+6. **Penjelasan**: LLM dapat menjelaskan konsep yang kompleks menjadi lebih sederhana dan mudah dimengerti.
+7. **Kemampuan Analisis**: LLM dapat melakukan analisis sintaks, analisis semantik, dan analisis retorika teks dengan lebih baik.
+
+Dengan demikian, Large Language Models dapat menjadi alat yang sangat berguna dalam berbagai aplikasi, seperti: 
+
+-            Assistans Virtual
+-            Pembantu Layanan Pelanggan
+-             Bahasa Pembicara Bualimbahasa
+-            Chamber Of Accountant
+- Syarikat.",Yes,4,5510.098799946718,2025-12-17 10:28:36
+What is the Transformer architecture and how does it work?,Transformer uses self-attention mechanism to understand word relationships,"Transformer Architecture merupakan arsitektur yang digunakan dalam model kecerdasan buatan (AI) untuk memproses bahasa alami. Diperkenalkan dalam makalah ""Attention is All You Need"", Transformer menggunakan mekanisme self-attention untuk memahami hubungan antar kata tanpa tergantung urutan linear. Dengan demikian, Transformer dapat memproses jutaan hingga miliaran parameter, memungkinkan model untuk memahami konteks bahasa yang lebih kompleks.",Yes,4,5345.518499962054,2025-12-17 10:28:43
+What are some popular examples of Large Language Models?,"GPT, BERT, ChatGPT, Llama, and other models mentioned in the documents","Contoh LLM yang terkenal meliputi:
+
+* GPT (Generative Pre-trained Transformer) dari OpenAI
+* BERT (Bidirectional Encoder Representations from Transformers) dari Google
+
+Keduanya merupakan contoh LLM yang telah bersukses dalam memahami dan menghasilkan bahasa alami.",No,4,1691.676399903372,2025-12-17 10:28:45
+How is an LLM trained and what stages are involved?,pre-training on large text datasets and fine-tuning on specific tasks,"Menurut konteks yang diberikan, terdapat 2 tahapan utama dalam melatih Large Language Model (LLM):
+
+1. **Pre-training**: Model dilatih pada kumpulan data teks yang besar (seperti artikel, buku, situs web) untuk memahami pola umum dalam bahasa.
+2. **Fine-tuning**: Model dilatih lebih lanjut pada dataset yang lebih kecil dan lebih spesifik, seperti data percakapan atau teks medis, untuk tujuan yang lebih spesifik.
+
+Dalam proses ini, model LLM melatih dirinya pada data yang lebih besar dan umum, kemudian dia latih lagi pada data yang lebih kecil dan spesifik untuk memperoleh kemampuan yang lebih tepat dan akurat.",Yes,4,829.1909999679774,2025-12-17 10:28:47
+What are the applications of Large Language Models?,"text generation, sentiment analysis, chatbots, translation, and various NLP tasks","Berdasarkan teks, Large Language Models (LLM) memiliki beberapa aplikasi, yaitu:
+
+1. Pemahaman Bahasa: Mempahami konteks dan makna di dalam teks manusia.
+2. Kemampuan Generatif: Mampu menghasilkan teks yang relevan dan koheren.
+3. Skalabilitas: Dapat diproses pada skala data yang sangat besar.
+
+LLM juga memiliki hubungan dengan beberapa komponen AI, yaitu:
+
+1. Machine Learning (ML): LLM adalah implementasi Machine Learning (ML) tingkat lanjut, khususnya Deep Learning.
+2. Deep Learning (DL): Deep Learning adalah tulang punggung teknis dari LLM.
+3. Machine Language (Bahasa Mesin): Walaupun terdengar mirip, Machine Language (bahasa mesin) berbeda dari LLM.
+
+Selain itu, LLM juga merupakan salah satu aplikasi AI yang sangat spesifik, di mana teknologi ini merepresentasikan kemampuan AI untuk meniru pemahaman dan komunikasi manusia.",No,4,3716.793700004928,2025-12-17 10:28:52
+What is the relationship between LLM and Machine Learning?,LLM is advanced implementation of deep learning within machine learning,"LLM (Large Language Model) adalah implementasi Machine Learning (ML) tingkat lanjut, khususnya Deep Learning.",Yes,4,1257.7181999804452,2025-12-17 10:28:55
+What are the challenges and ethical considerations for LLMs?,"bias, privacy concerns, ethical regulations, and responsible AI development","Untuk menjawab pertanyaan terkait tantangan dan pertimbangan etis mengenai LLM (Large Language Model), kita perlu mengacu pada informasi yang disediakan mengenai pengembangan dan penerapan LLM. Meskipun tidak eksplisit disebutkan “challenges and ethical considerations”, tetapi dapat ditebak berdasarkan konteks. 
+
+Apa saja tantangan yang relevan untuk model ini? Pertimbangan etis?
+
+1.  **Tantangan:**
+    *   Industri teknologi cenderung mengacu pada tantangan atau persoalan dalam pengembangan, penerapan, dan manajemen informasi yang efektif, termasuk biaya, kompleksitas algoritma, dan perlindungan privasi.
+    *   Sama halnya dengan integrasi antar sistem untuk meningkatkan performa.
+    *   Pengembangan, khususnya yang terkait dinamika dan integrasi ke nilai dan nilai sistem.
+2.  **Pertimbangan Etis:**
+    *   Regulasi dan kebijakan untuk memastikan penggunaan LLM secara etis
+    *   Perlindungan privasi data
+    *   Potensi penggunaan untuk kepentingan sosial dan politik
+    *   Perlindungan terhadap kesalahan pada penggunaan model",No,4,4346.601500059478,2025-12-17 10:29:00
